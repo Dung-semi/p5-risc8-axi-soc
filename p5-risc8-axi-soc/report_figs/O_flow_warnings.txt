@@ -1,0 +1,12 @@
+LibreLane warnings, final run runs/run_100mhz_ssfix (log: logs/librelane_ssfix.log)
+Lines with ERROR: 0
+
+count  code                 meaning / why it is harmless here
+  448  Verilator TIMESCALEMOD  some src files have `timescale, some (from P4) do not; lint only, synthesis ignores it
+ 1002  OpenROAD EST-0026     "Missing route to pin": buffers added by the post-GRT timing repair (RUN_POST_GRT_RESIZER_TIMING) have no global route yet, so STA estimates their wires; detailed routing then routes them (0 DRC, LVS clean)
+   13  OpenSTA STA-1140      library re-read for another corner; informational
+   11  TritonRoute DRT-0349  "LEF58_ENCLOSURE with no CUTCLASS" in the Sky130 tech LEF; known PDK message
+    2  Resizer RSZ-0020      resizer note during design repair
+
+Design-rule checks still reported (not timing):  max fanout 37 (all corners), max slew 9-10 and max cap 1-2 at ss only.
+Timing / physical checks: 0 setup, 0 hold violations at all 9 corners; 0 Magic DRC, 0 KLayout DRC, LVS clean, 0 antenna.

@@ -1,0 +1,36 @@
+digraph soc {
+  rankdir=TB;
+  graph [fontname="Helvetica", fontsize=12, label="risc8_soc_top: RISC8 5-stage + AMBA AXI4-Lite / APB (P5)", labelloc=t, nodesep=0.25, ranksep=0.45];
+  node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#ddf4ff", color="#0550ae"];
+  edge  [fontname="Helvetica", fontsize=9, color="#444444"];
+
+  rom   [label="prog_rom\n16-bit instructions\n(UART, timer, ADC program)", fillcolor="#fff8c5", color="#9a6700"];
+  cpu   [label="risc8_pipe\nIF  ID  EX  MEM  WB\nforwarding, load-use stall,\nbranch flush, bus freeze\n(alu, regfile)", fillcolor="#dafbe1", color="#1a7f37"];
+  mst   [label="axil_master\nLD/ST -> AXI4-Lite\nWSTRB byte lanes"];
+  xbar  [label="axil_interconnect\naddress decode\n+ DECERR default slave", fillcolor="#fbefff", color="#8250df"];
+  ram   [label="axil_ram\n16 B @ 0x00-0x0F"];
+  adc   [label="axil_adc  @ 0x10-0x13\naxil2reg8 + adc_periph\n(adc_sar, adc_to_bcd)"];
+  tmr   [label="axil_timer  @ 0x30-0x3A\naxil2reg8 + gp_timer\n(PWM, capture, IRQ)"];
+  br    [label="axil2apb bridge\n@ 0xE0-0xFF\nSETUP / ACCESS", fillcolor="#fff1e5", color="#bc4c00"];
+  uart  [label="apb_uart  @ 0xF0-0xF8\nuart_tx, uart_rx\n115200 bd (868 clk/bit)", fillcolor="#fff1e5", color="#bc4c00"];
+  gpio  [label="apb_gpio  @ 0xE0", fillcolor="#fff1e5", color="#bc4c00"];
+
+  node [shape=plaintext, style="", fillcolor=white, color=white];
+  p_uart [label="uart_rx / uart_tx"];
+  p_gpio [label="gpio_out[7:0]"];
+  p_adc  [label="adc_dac[7:0], adc_sample\nadc_cmp (external DAC+comparator)"];
+  p_tmr  [label="cap_in, pwm_out, timer_irq"];
+  p_cpu  [label="halted, bus_err"];
+
+  rom -> cpu [label="instr[15:0]"];
+  cpu -> rom [label="pc[7:0]", style=dashed];
+  cpu -> mst [label="dreq/dwe/daddr/dwdata\nddone/drdata"];
+  mst -> xbar [label="AXI4-Lite\nAW W B AR R (32-bit)", penwidth=2];
+  xbar -> ram [penwidth=2];
+  xbar -> adc [penwidth=2];
+  xbar -> tmr [penwidth=2];
+  xbar -> br  [penwidth=2];
+  br -> uart [label="APB"];
+  br -> gpio [label="APB"];
+  uart -> p_uart; gpio -> p_gpio; adc -> p_adc; tmr -> p_tmr; cpu -> p_cpu [style=dotted];
+}

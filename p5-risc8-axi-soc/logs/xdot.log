@@ -1,0 +1,2 @@
+/usr/lib/python3/dist-packages/xdot/ui/elements.py:174: UserWarning: Font family 'Times-Roman' is not available, using 'Cantarell 11'
+  warnings.warn(msg)

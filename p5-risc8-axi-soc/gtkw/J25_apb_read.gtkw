@@ -1,0 +1,36 @@
+[*] APB read: CPU polls UART STATUS (0xF4) through the bridge
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 300000
+[size] 1800 950
+[pos] 0 0
+*-6.421464 300000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.clk
+@22
+tb_soc.dut.araddr[31:0]
+@28
+tb_soc.dut.arvalid
+@28
+tb_soc.dut.arready
+@22
+tb_soc.dut.paddr[31:0]
+@28
+tb_soc.dut.pwrite
+@28
+tb_soc.dut.psel_uart
+@28
+tb_soc.dut.penable
+@28
+tb_soc.dut.pready_uart
+@22
+tb_soc.dut.prdata_uart[31:0]
+@28
+tb_soc.dut.rvalid
+@22
+tb_soc.dut.rdata[31:0]

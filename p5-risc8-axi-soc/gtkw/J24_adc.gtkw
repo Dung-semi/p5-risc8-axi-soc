@@ -1,0 +1,24 @@
+[*] Part J-24: one SAR ADC conversion (binary search -> 160)
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 455000
+[size] 1800 950
+[pos] 0 0
+*-8.158429 455000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.clk
+@28
+tb_soc.adc_sample
+@24
+tb_soc.adc_dac[7:0]
+@28
+tb_soc.adc_cmp
+@28
+tb_soc.dut.u_adc.u_sar.done
+@24
+tb_soc.dut.u_adc.u_sar.result[7:0]

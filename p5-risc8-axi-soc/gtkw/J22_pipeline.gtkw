@@ -1,0 +1,30 @@
+[*] Part J-22: inside the pipeline - freeze, load-use stall, branch flush, retire
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 150000
+[size] 1800 950
+[pos] 0 0
+*-7.360063 150000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.clk
+@22
+tb_soc.dut.u_cpu.pc[7:0]
+@22
+tb_soc.dut.u_cpu.fd_instr[15:0]
+@22
+tb_soc.dut.u_cpu.de_op[3:0]
+@22
+tb_soc.dut.u_cpu.em_op[3:0]
+@28
+tb_soc.dut.u_cpu.stall_id
+@28
+tb_soc.dut.u_cpu.ex_take
+@28
+tb_soc.dut.u_cpu.freeze
+@28
+tb_soc.dut.u_cpu.retire

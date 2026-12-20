@@ -1,0 +1,28 @@
+[*] Part J-20: AXI4-Lite read of ADC_DATA (0x10)
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 11110000
+[size] 1800 950
+[pos] 0 0
+*-6.743392 11110000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.clk
+@22
+tb_soc.dut.araddr[31:0]
+@28
+tb_soc.dut.arvalid
+@28
+tb_soc.dut.arready
+@28
+tb_soc.dut.rvalid
+@28
+tb_soc.dut.rready
+@22
+tb_soc.dut.rdata[31:0]
+@22
+tb_soc.dut.rresp[1:0]

@@ -1,0 +1,26 @@
+[*] UART TX: one frame 'O' (0x4F) = start + 8 data (LSB first) + stop
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 230000
+[size] 1800 950
+[pos] 0 0
+*-10.287712 230000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.clk
+@22
+tb_soc.dut.paddr[31:0]
+@28
+tb_soc.dut.pwrite
+@22
+tb_soc.dut.pwdata[31:0]
+@28
+tb_soc.dut.psel_uart
+@28
+tb_soc.dut.u_uart.tx_busy
+@28
+tb_soc.uart_tx

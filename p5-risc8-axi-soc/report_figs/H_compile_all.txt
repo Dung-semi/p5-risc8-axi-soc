@@ -1,0 +1,2 @@
+iverilog -g2005 -Wall src/*.v (20 files) -> exit 0
+20

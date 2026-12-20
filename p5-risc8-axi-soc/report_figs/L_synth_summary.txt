@@ -1,0 +1,6 @@
+Synthesis done.
+  Netlist : results/risc8_soc_top.synth.v
+  Report  : reports/synth_stat.txt
+   Chip area for module '\risc8_soc_top': 35974.502400
+sky130 cells in netlist: 3347
+flip-flops = 765

@@ -1,0 +1,32 @@
+[*] Part J-23: timer counter sawtooth, PWM 25 %, capture -> IRQ
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 25800000
+[size] 1800 950
+[pos] 0 0
+*-12.112626 25800000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@8024
+tb_soc.dut.u_timer.u_timer.cnt[15:0]
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@28
+tb_soc.pwm_out
+@28
+tb_soc.cap_in
+@28
+tb_soc.timer_irq

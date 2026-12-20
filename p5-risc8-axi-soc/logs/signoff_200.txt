@@ -1,0 +1,23 @@
+
+Signoff summary for runs/run_200mhz  (timing at 'tt' corners)
+--------------------------------------------------------------
+Setup worst slack (ns)            0.259   target >= 0      PASS
+Setup TNS (ns)                    0.000   target = 0       PASS
+Hold worst slack (ns)             0.308   target >= 0      PASS
+Hold TNS (ns)                     0.000   target = 0       PASS
+Clock skew, real (ns)             0.036   target <= 0.100  PASS
+Routing DRC errors                0.000   target = 0       PASS
+Magic DRC errors                  0.000   target = 0       PASS
+KLayout DRC errors                0.000   target = 0       PASS
+LVS errors                        0.000   target = 0       PASS
+Antenna violating nets            0.000   target = 0       PASS
+--------------------------------------------------------------
+For information, 'ss' corners: setup WNS -2.855 ns, hold WNS 0.088 ns
+--------------------------------------------------------------
+Instances                         14007
+Core area (um^2)                83555.1
+Utilization                    0.660587
+Die box (um)               0.0 0.0 301.09 311.81
+--------------------------------------------------------------
+P4 SIGNOFF: ALL TARGETS MET
+GDSII: runs/run_200mhz/final/gds/risc8_soc_top.gds

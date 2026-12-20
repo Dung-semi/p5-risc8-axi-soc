@@ -1,0 +1,148 @@
+[*] P5 RISC8 AXI SoC - demo (all buses, grouped)
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 0
+[size] 1900 1000
+[pos] 0 0
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 300
+[sst_expanded] 0
+@28
+tb_soc.clk
+@28
+tb_soc.rst_n
+@800200
+-1. AXI4-Lite WRITE (AW / W / B)
+@22
+tb_soc.dut.awaddr[31:0]
+@28
+tb_soc.dut.awvalid
+@28
+tb_soc.dut.awready
+@22
+tb_soc.dut.wdata[31:0]
+@22
+tb_soc.dut.wstrb[3:0]
+@28
+tb_soc.dut.wvalid
+@28
+tb_soc.dut.wready
+@28
+tb_soc.dut.bvalid
+@28
+tb_soc.dut.bready
+@22
+tb_soc.dut.bresp[1:0]
+@1000200
+-1. AXI4-Lite WRITE (AW / W / B)
+@800200
+-2. AXI4-Lite READ (AR / R)
+@22
+tb_soc.dut.araddr[31:0]
+@28
+tb_soc.dut.arvalid
+@28
+tb_soc.dut.arready
+@28
+tb_soc.dut.rvalid
+@28
+tb_soc.dut.rready
+@22
+tb_soc.dut.rdata[31:0]
+@22
+tb_soc.dut.rresp[1:0]
+@1000200
+-2. AXI4-Lite READ (AR / R)
+@800200
+-3. APB WRITE / READ (SETUP -> ACCESS)
+@22
+tb_soc.dut.paddr[31:0]
+@28
+tb_soc.dut.pwrite
+@28
+tb_soc.dut.psel_uart
+@28
+tb_soc.dut.penable
+@28
+tb_soc.dut.pready_uart
+@22
+tb_soc.dut.pwdata[31:0]
+@22
+tb_soc.dut.prdata_uart[31:0]
+@1000200
+-3. APB WRITE / READ (SETUP -> ACCESS)
+@800200
+-4. UART TX
+@28
+tb_soc.dut.u_uart.tx_busy
+@28
+tb_soc.uart_tx
+@1000200
+-4. UART TX
+@800200
+-5. UART RX
+@28
+tb_soc.uart_rx
+@28
+tb_soc.dut.u_uart.rx_valid
+@22
+tb_soc.dut.u_uart.rx_byte[7:0]
+@1000200
+-5. UART RX
+@800200
+-6. TIMER / PWM
+@8024
+tb_soc.dut.u_timer.u_timer.cnt[15:0]
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@28
+tb_soc.pwm_out
+@28
+tb_soc.cap_in
+@28
+tb_soc.timer_irq
+@1000200
+-6. TIMER / PWM
+@800200
+-7. SAR ADC
+@28
+tb_soc.adc_sample
+@22
+tb_soc.adc_dac[7:0]
+@28
+tb_soc.adc_cmp
+@28
+tb_soc.dut.u_adc.u_sar.done
+@22
+tb_soc.dut.u_adc.u_sar.result[7:0]
+@1000200
+-7. SAR ADC
+@800200
+-8. RISC8 PIPELINE
+@22
+tb_soc.dut.u_cpu.pc[7:0]
+@22
+tb_soc.dut.u_cpu.fd_instr[15:0]
+@22
+tb_soc.dut.u_cpu.de_op[3:0]
+@22
+tb_soc.dut.u_cpu.em_op[3:0]
+@28
+tb_soc.dut.u_cpu.stall_id
+@28
+tb_soc.dut.u_cpu.ex_take
+@28
+tb_soc.dut.u_cpu.freeze
+@28
+tb_soc.dut.u_cpu.retire
+@1000200
+-8. RISC8 PIPELINE

@@ -1,0 +1,24 @@
+[*] UART RX: testbench sends one byte, rx_valid, CPU reads it over APB
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 31400000
+[size] 1800 950
+[pos] 0 0
+*-10.617861 31400000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.uart_rx
+@28
+tb_soc.dut.u_uart.rx_valid
+@22
+tb_soc.dut.u_uart.rx_byte[7:0]
+@22
+tb_soc.dut.paddr[31:0]
+@28
+tb_soc.dut.psel_uart
+@22
+tb_soc.dut.prdata_uart[31:0]

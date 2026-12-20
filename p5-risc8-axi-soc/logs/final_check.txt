@@ -1,0 +1,17 @@
+bash scripts/final_check.sh
+P5 final check  (2026-12-10 05:27)
+----------------------------------------------------------------------------------------------------
+H  compile src/*.v with -Wall                20 files, exit 0, 0 msg                  PASS
+I  RTL simulation                            CPI 3.10, AXI+APB clean: 2/2             PASS
+K  experiments (forwarding, wait states)     5/5 passed                               PASS
+L  synthesis                                 3347 Sky130 cells, reported 0 problems   PASS
+M  pre-layout STA @100 MHz (tt)              Setup 2.606  Hold 0.114                  PASS
+N  LEC (RTL == netlist)                      781 are proven and 0 are unproven        PASS
+N  GLS, synthesis netlist                    5 UART lines                             PASS
+N  GLS, routed netlist (run_100mhz_ssfix)    5 UART lines                             PASS
+P  signoff @100 MHz, tt corners              setup 4.929  hold 0.317  (0 FAIL lines)  PASS
+P  signoff @100 MHz, ss corners              setup 0.639  hold 0.871  (0 FAIL lines)  PASS
+Q  200 MHz must FAIL at ss (WITH error)      ss setup -2.855                          PASS (expected FAIL)
+R  GDSII exists                              8.3M runs/run_100mhz_ssfix/final/gds/risc8_soc_top.gds PASS
+----------------------------------------------------------------------------------------------------
+P5 FINAL CHECK: ALL PASS

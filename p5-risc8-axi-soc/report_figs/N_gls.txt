@@ -1,0 +1,12 @@
+[343575000] uart_tx line 1: "OK"
+[952145000] uart_tx line 2: "625mV"
+[954900000] gpio_out = 0xa0  (ADC code 160)
+[962850000] pwm_out: 128 clocks high, 384 low  (duty 25 %)
+[962945000] timer_irq = 1 after the capture edge
+[1560755000] uart_tx line 3: "625mV"
+[1577250000] pwm_out: 256 clocks high, 256 low  (duty 50 %)
+[2169385000] uart_tx line 4: "625mV"
+[2777995000] uart_tx line 5: "296mV"
+[2792450000] gpio_out = 0x4c  (ADC code 76)
+TEST PASSED
+real	1m16.035s

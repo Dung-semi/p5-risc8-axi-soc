@@ -1,0 +1,34 @@
+[*] PWM: duty changes from 25 % to 50 % after the CPU writes the compare register
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 30000000
+[size] 1800 950
+[pos] 0 0
+*-13.609640 30000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@8024
+tb_soc.dut.u_timer.u_timer.cnt[15:0]
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@28
+tb_soc.pwm_out
+@22
+tb_soc.dut.awaddr[31:0]
+@28
+tb_soc.dut.awvalid
+@22
+tb_soc.dut.wdata[31:0]

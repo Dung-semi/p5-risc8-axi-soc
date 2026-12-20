@@ -1,0 +1,34 @@
+[*] Part J-21: AXI write to 0xF0 -> bridge -> APB write to the UART
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 240000
+[size] 1800 950
+[pos] 0 0
+*-6.006426 240000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.clk
+@22
+tb_soc.dut.awaddr[31:0]
+@28
+tb_soc.dut.awvalid
+@28
+tb_soc.dut.awready
+@28
+tb_soc.dut.bvalid
+@22
+tb_soc.dut.paddr[31:0]
+@28
+tb_soc.dut.pwrite
+@22
+tb_soc.dut.pwdata[31:0]
+@28
+tb_soc.dut.psel_uart
+@28
+tb_soc.dut.penable
+@28
+tb_soc.dut.pready_uart

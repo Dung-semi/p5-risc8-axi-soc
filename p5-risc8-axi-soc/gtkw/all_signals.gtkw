@@ -1,0 +1,123 @@
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 150000
+[size] 1800 950
+[pos] 0 0
+*-8.0 150000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 230
+@200
+-Clock / reset
+@28
+tb_soc.clk
+@28
+tb_soc.rst_n
+@200
+-CPU pipeline
+@22
+tb_soc.dut.u_cpu.pc[7:0]
+@22
+tb_soc.dut.u_cpu.fd_instr[15:0]
+@22
+tb_soc.dut.u_cpu.de_op[3:0]
+@22
+tb_soc.dut.u_cpu.em_op[3:0]
+@28
+tb_soc.dut.u_cpu.stall_id
+@28
+tb_soc.dut.u_cpu.ex_take
+@28
+tb_soc.dut.u_cpu.freeze
+@28
+tb_soc.dut.u_cpu.retire
+@200
+-AXI4-Lite write
+@22
+tb_soc.dut.awaddr[31:0]
+@28
+tb_soc.dut.awvalid
+@28
+tb_soc.dut.awready
+@22
+tb_soc.dut.wdata[31:0]
+@22
+tb_soc.dut.wstrb[3:0]
+@28
+tb_soc.dut.wvalid
+@28
+tb_soc.dut.wready
+@28
+tb_soc.dut.bvalid
+@28
+tb_soc.dut.bready
+@22
+tb_soc.dut.bresp[1:0]
+@200
+-AXI4-Lite read
+@22
+tb_soc.dut.araddr[31:0]
+@28
+tb_soc.dut.arvalid
+@28
+tb_soc.dut.arready
+@28
+tb_soc.dut.rvalid
+@28
+tb_soc.dut.rready
+@22
+tb_soc.dut.rdata[31:0]
+@22
+tb_soc.dut.rresp[1:0]
+@200
+-APB (UART)
+@22
+tb_soc.dut.paddr[31:0]
+@28
+tb_soc.dut.pwrite
+@22
+tb_soc.dut.pwdata[31:0]
+@28
+tb_soc.dut.psel_uart
+@28
+tb_soc.dut.penable
+@28
+tb_soc.dut.pready_uart
+@200
+-Timer
+@8024
+tb_soc.dut.u_timer.u_timer.cnt[15:0]
+@20000
+-
+@20000
+-
+@20000
+-
+@20000
+-
+@28
+tb_soc.pwm_out
+@28
+tb_soc.cap_in
+@28
+tb_soc.timer_irq
+@200
+-SAR ADC
+@28
+tb_soc.adc_sample
+@24
+tb_soc.adc_dac[7:0]
+@28
+tb_soc.adc_cmp
+@28
+tb_soc.dut.u_adc.u_sar.done
+@24
+tb_soc.dut.u_adc.u_sar.result[7:0]
+@200
+-UART pins / GPIO
+@28
+tb_soc.uart_rx
+@28
+tb_soc.uart_tx
+@22
+tb_soc.gpio_out[7:0]

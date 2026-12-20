@@ -1,0 +1,13 @@
+    tee -o reports/synth_check.txt check -assert
+22.6. Executing CHECK pass (checking for obvious problems).
+Checking module risc8_soc_top...
+Found and reported 0 problems.
+Checking read port `$flatten\u_rom.$auto$proc_rom.cc:155:do_switch$656'[0] in module `\risc8_soc_top': FF found, but with a mux select that doesn't seem to correspond to transparency logic.
+Checking read port `\u_ram.mem'[0] in module `\risc8_soc_top': merging output FF to cell.
+Checking read port address `$flatten\u_rom.$auto$proc_rom.cc:155:do_switch$656'[0] in module `\risc8_soc_top': address FF has async set and/or reset, not supported.
+22.26. Executing CHECK pass (checking for obvious problems).
+Checking module risc8_soc_top...
+Found and reported 0 problems.
+29. Executing CHECK pass (checking for obvious problems).
+Checking module risc8_soc_top...
+Found and reported 0 problems.

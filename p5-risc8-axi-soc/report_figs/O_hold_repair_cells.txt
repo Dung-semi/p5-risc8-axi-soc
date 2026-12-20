@@ -1,0 +1,7 @@
+Hold-fix and timing-repair cells in the final routed netlist (runs/run_100mhz_ssfix/final/nl/risc8_soc_top.nl.v)
+hold buffers (instances named hold*):   589
+delay cells by type:
+    589 sky130_fd_sc_hd__dlygate4sd3_1
+    112 sky130_fd_sc_hd__clkdlybuf4s25_1
+repair buffers (rebuffer*/split*/wire*/max_length*): 0
+clock buffers (clkbuf_*): 94

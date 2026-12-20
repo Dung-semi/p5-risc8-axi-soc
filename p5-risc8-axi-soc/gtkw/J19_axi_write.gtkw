@@ -1,0 +1,34 @@
+[*] Part J-19: AXI4-Lite write (CPU sets the timer)
+[dumpfile] "/home/lekydung/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[timestart] 5520000
+[size] 1800 950
+[pos] 0 0
+*-7.006426 5520000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_soc.
+[treeopen] tb_soc.dut.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_soc.clk
+@22
+tb_soc.dut.awaddr[31:0]
+@28
+tb_soc.dut.awvalid
+@28
+tb_soc.dut.awready
+@22
+tb_soc.dut.wdata[31:0]
+@22
+tb_soc.dut.wstrb[3:0]
+@28
+tb_soc.dut.wvalid
+@28
+tb_soc.dut.wready
+@28
+tb_soc.dut.bvalid
+@28
+tb_soc.dut.bready
+@22
+tb_soc.dut.bresp[1:0]
